@@ -1,6 +1,48 @@
 {
   "entries": [
     {
+      "date": "2026-12-09",
+      "generated_at": "2026-12-09 12:00:05 +0800",
+      "model": "grok-4.20-0309-non-reasoning",
+      "unique_tweets": 201,
+      "tickers": [
+        [
+          "$NVDA",
+          16
+        ],
+        [
+          "$AMD",
+          8
+        ],
+        [
+          "$MRVL",
+          7
+        ],
+        [
+          "$AVGO",
+          7
+        ],
+        [
+          "$MU",
+          5
+        ],
+        [
+          "$TSLA",
+          3
+        ],
+        [
+          "$QQQ",
+          2
+        ],
+        [
+          "$CRDO",
+          2
+        ]
+      ],
+      "teaser": "美股观察日报·今日导读",
+      "report_path": "reports/2026-12-09.html"
+    },
+    {
       "date": "2026-12-08",
       "generated_at": "2026-12-08 12:00:02 +0800",
       "model": "grok-4.20-0309-non-reasoning",
@@ -3193,5 +3235,5 @@
       "report_path": "reports/2026-06-06.html"
     }
   ],
-  "last_updated": "2026-12-08 12:00:02 +0800"
+  "last_updated": "2026-12-09 12:00:05 +0800"
 }
